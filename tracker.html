@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Canvas Dashboard</title>
+  <!-- Load fonts -->
+  
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;900&display=swap" rel="stylesheet"/>
+  <style>
+/* Local Denton font faces (OTF) */
+    @font-face {
+      font-family: 'Denton';
+      src: url('fonts/DentonCondensedTest-Regular.otf') format('opentype');
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'Denton';
+      src: url('fonts/DentonCondensedTest-Bold.otf') format('opentype');
+      font-weight: 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+/* Local Denton font faces */
+    /* Local  font faces */
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Inter', sans-serif;
+      overflow: hidden;
+    }
+    /* Centered and scaled main container (shifted up for true visual center) */
+    #main {
+      transform: scale(0.75);
+      transform-origin: center center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      position: relative;
+      top: -72px; /* lift the whole block for vertical centering */
+    }
+    canvas { background: transparent; border: none; }
+    /* Quote spacing = 60px below grid */
+    #quote { margin-top: 60px; text-align: center; color: #141414; }
+    #quote p { margin: 0; font-size: 20px; line-height: 1.8; }
+  </style>
+</head>
+<body>
+  <div id="main">
+    <canvas id="dashboard"></canvas>
+    <div id="quote">
+      <p>You could leave life right now. Let that determine what you do and say and think</p>
+      <p>-Marcus aurelius</p>
+    </div>
+  </div>
+  <script src="tracker.js" defer></script>
+</body>
+</html>
